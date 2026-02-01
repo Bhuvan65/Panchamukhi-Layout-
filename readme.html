@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panchamukhi Layout Welfare Association</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdfbf7;
+        }
+
+        .header-bg {
+            background-color: #1a4d2e;
+        }
+
+        .footer-bg {
+            background-color: #1a4d2e;
+        }
+
+        .btn-primary {
+            background-color: #2d5a43;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #1a4d2e;
+            transform: translateY(-1px);
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+
+        .nav-link {
+            position: relative;
+            color: #4b5563;
+            font-weight: 500;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: #2d5a43;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="header-bg text-white py-6">
+        <div class="container mx-auto px-4 flex items-center gap-6">
+            <!-- Logo Container -->
+            <div class="w-20 h-20 bg-white rounded-full border-2 border-yellow-600 flex items-center justify-center flex-shrink-0 overflow-hidden shadow-lg">
+                <img src="https://lh3.googleusercontent.com/p/AF1QipOelbhfh-q61hUmF3IpU8klDQOuKhdKHkvLW1M3=s1360-w1360-h1020-rw" 
+                     alt="Panchamukhi Layout Logo" 
+                     class="w-full h-full object-cover"
+                     onerror="this.parentElement.innerHTML='<i data-lucide=\'home\' class=\'w-10 h-10 text-yellow-700\'></i>'">
+            </div>
+            <div>
+                <h1 class="text-3xl md:text-4xl font-bold tracking-tight">Panchamukhi Layout Welfare Association</h1>
+                <p class="text-yellow-100 text-lg opacity-90">Kammasandra Main Road, Vadarahalli</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-start h-16">
+                <div class="flex space-x-8">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About Us</a>
+                    <a href="#objectives" class="nav-link">Objectives</a>
+                    <a href="#contact" class="nav-link">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        <div class="max-w-6xl mx-auto space-y-8">
+            
+            <!-- About & Location Grid -->
+            <div id="home" class="grid md:grid-cols-3 gap-8">
+                <!-- About Our Association -->
+                <div id="about" class="md:col-span-2 card p-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">About Our Association</h2>
+                    <div class="flex flex-col md:flex-row gap-6">
+                        <div class="flex-1 space-y-4 text-gray-600 leading-relaxed">
+                            <p>
+                                The Panchamukhi Layout Welfare Association is dedicated to the welfare, growth, and sustainable development of our community. We work tirelessly to ensure a harmonious living environment for all residents of the layout.
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-700 font-bold">•</span>
+                                    <span>Initiating community development projects for a cleaner and safer environment.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-700 font-bold">•</span>
+                                    <span>Representing the residents' interests to local authorities for infrastructure improvements.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="md:w-1/3">
+                            <div class="rounded-lg overflow-hidden border border-gray-200 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1590019223938-166274438596?q=80&w=600&auto=format&fit=crop" 
+                                     alt="Association Entrance" 
+                                     class="w-full h-auto object-cover"
+                                     onerror="this.src='https://via.placeholder.com/300x200?text=Panchamukhi+Entrance'">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Location Details -->
+                <div class="card p-8 flex flex-col">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">Location</h2>
+                    <div class="space-y-6 flex-grow">
+                        <a href="https://share.google/XRMz5Csjwa4ja3e2B" target="_blank" class="block group">
+                            <div class="rounded-lg overflow-hidden border border-gray-200 aspect-video relative bg-blue-50 flex items-center justify-center transition-all group-hover:border-green-500">
+                                <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#2d5a43 1px, transparent 1px); background-size: 20px 20px;"></div>
+                                <div class="z-10 bg-white p-3 rounded-full shadow-lg group-hover:scale-110 transition-transform">
+                                    <i data-lucide="map-pin" class="text-red-500 w-8 h-8"></i>
+                                </div>
+                                <div class="absolute bottom-2 right-2 bg-white/90 px-2 py-1 rounded text-[10px] font-bold text-gray-500 uppercase">View on Maps</div>
+                            </div>
+                        </a>
+                        <div class="text-gray-700 text-sm space-y-2">
+                            <p class="font-semibold text-gray-900">Address:</p>
+                            <p>Panchamukhi Layout, Near Kammasandra Main Road</p>
+                            <p>Vadarahalli, Dasanapura</p>
+                            <p>Bengaluru, PIN Code: 562130</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Objectives & Contact Grid -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Our Objectives -->
+                <div id="objectives" class="card p-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-8 border-b pb-2">Our Objectives</h2>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-center gap-3 p-4 rounded-xl bg-green-50/50 border border-green-100">
+                            <div class="text-green-700"><i data-lucide="sparkles" class="w-6 h-6"></i></div>
+                            <span class="font-medium text-gray-700">Cleanliness</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 rounded-xl bg-green-50/50 border border-green-100">
+                            <div class="text-green-700"><i data-lucide="shield-check" class="w-6 h-6"></i></div>
+                            <span class="font-medium text-gray-700">Security</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 rounded-xl bg-green-50/50 border border-green-100">
+                            <div class="text-green-700"><i data-lucide="calendar" class="w-6 h-6"></i></div>
+                            <span class="font-medium text-gray-700">Community Events</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 rounded-xl bg-green-50/50 border border-green-100">
+                            <div class="text-green-700"><i data-lucide="landmark" class="w-6 h-6"></i></div>
+                            <span class="font-medium text-gray-700">Advocacy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Us -->
+                <div id="contact" class="card p-8 border-t-4 border-green-700">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-8 border-b pb-2">Contact Information</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-700 group-hover:bg-green-700 group-hover:text-white transition-colors">
+                                <i data-lucide="phone" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500 font-semibold uppercase tracking-wider">Call Us</p>
+                                <a href="tel:9686621110" class="text-lg font-bold text-gray-800 hover:text-green-700">9686621110</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-700 group-hover:bg-green-700 group-hover:text-white transition-colors">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-500 font-semibold uppercase tracking-wider">Email Us</p>
+                                <a href="mailto:panchamukhilayout.wa@gmail.com" class="text-lg font-bold text-gray-800 hover:text-green-700 break-all">panchamukhilayout.wa@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bg text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="opacity-80">© 2026 Panchamukhi Layout Welfare Association</p>
+            <p class="text-xs mt-2 opacity-60 uppercase tracking-widest">Kammasandra Main Road • Vadarahalli • Dasanapura</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
